@@ -15,7 +15,7 @@ class TestBurger:
         assert burger.bun is None
         assert burger.ingredients == []
 
-    @allure.title('Добавления булочки в бургер')
+    @allure.title('Добавление булочки в бургер')
     def test_set_buns_sets_buns_correctly(self):
         burger = Burger()
         mock_bun = Mock(spec=Bun)
@@ -44,7 +44,7 @@ class TestBurger:
 
         assert burger.ingredients == [mock_ing_2]
 
-    @allure.title('Изменения позиции ингредиента')
+    @allure.title('Изменение позиции ингредиента')
     def test_move_ingredient_moves_position(self):
         burger = Burger()
         mock_ing_1 = Mock(spec=Ingredient)
